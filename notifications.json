@@ -9,12 +9,12 @@
       "url": "https://discord.gg/JemTpUfsfY"
     },
     {
-  "id": "update-updub-2026-12",
-  "type": "update",
-  "title": "Nova atualização disponível! 🚀",
-  "message": "Uma nova versão do UpDub+ está disponível! Atualize o aplicativo para aproveitar as novidades e melhorias.",
-  "date": "2026-12-09T19:00:00-03:00",
-  "url": "https://www.mediafire.com/file/80udsmrqblmqkq1/UpDub%252B.apk/file"
+      "id": "update-updub-2026-12",
+      "type": "update",
+      "title": "Nova atualização disponível! 🚀",
+      "message": "Uma nova versão do UpDub+ está disponível! Atualize o aplicativo para aproveitar as novidades e melhorias.",
+      "date": "2026-12-09T19:00:00-03:00",
+      "url": "https://www.mediafire.com/file/80udsmrqblmqkq1/UpDub%252B.apk/file"
     },
     {
       "id": "welcome-2026-10",
@@ -22,6 +22,14 @@
       "title": "Bem-vindo ao Up Dub+",
       "message": "Versão teste!",
       "date": "2026-10-09T12:00:00-03:00"
+    },
+    {
+      "id": "yona-update-2027",
+      "type": "update",
+      "title": "Em breve 2027 atualização! 🎉",
+      "message": "🎬 YONA FÃ DUB — Spoiler",
+      "date": "2026-12-30T12:00:00-03:00",
+      "url": "https://cdn.discordapp.com/attachments/1515148208882454539/1587842763381149877/yona-tour_1.mp4?ex=6b36694f&is=6b3517cf&hm=5c52e8d73390cd4d51adbbee8f76eeb69f64b64cb8872418f637b7d930855492"
     }
   ],
   "yona": []
