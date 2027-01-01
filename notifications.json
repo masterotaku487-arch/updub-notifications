@@ -22,15 +22,16 @@
       "title": "Bem-vindo ao Up Dub+",
       "message": "Versão teste!",
       "date": "2026-10-09T12:00:00-03:00"
-    },
-    {
-      "id": "yona-update-2027",
-      "type": "update",
-      "title": "Em breve 2027 atualização! 🎉",
-      "message": "🎬 YONA FÃ DUB — Spoiler",
-      "date": "2026-12-30T12:00:00-03:00",
-      "url": "https://cdn.discordapp.com/attachments/1515148208882454539/1587842763381149877/yona-tour_1.mp4?ex=6b36694f&is=6b3517cf&hm=5c52e8d73390cd4d51adbbee8f76eeb69f64b64cb8872418f637b7d930855492"
     }
   ],
-  "yona": []
+  "yona": [
+    {
+      "id": "yona-test-image-2027",
+      "title": "Em breve 2027 atualização! 🎉",
+      "message": "🎬 YONA FÃ DUB — Spoiler",
+      "date": "2027-01-01T00:37:00-03:00",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80jgWCov-t8IMF6oorAL-h4VlBcKGrXfcUSDP_J5xawqlma-7hUetkD0&s=10",
+      "url": "https://cdn.discordapp.com/attachments/1515148208882454539/1587842763381149877/yona-tour_1.mp4?ex=6b36694f&is=6b3517cf&hm=5c52e8d73390cd4d51adbbee8f76eeb69f64b64cb8872418f637b7d930855492"
+    }
+  ]
 }
