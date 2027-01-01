@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yona Fã-Dub: app de animes com dublagem de fãs para Android</title>
+<meta name="description" content="Assista animes dublados em português por estúdios de fãs. App Android com episódios para baixar, comentários, calendário de lançamentos e área para estúdios.">
+<link rel="canonical" href="https://yona-fadub.masterotaku487.workers.dev/">
+<link rel="icon" href="/logo.png">
+<!-- Google Search Console: cole aqui a meta tag de verificação -->
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Yona Fã-Dub">
+<meta property="og:title" content="Yona Fã-Dub: animes dublados por fãs">
+<meta property="og:description" content="Fan-dubs em português de vários estúdios, em um app para Android.">
+<meta property="og:url" content="https://yona-fadub.masterotaku487.workers.dev/">
+<meta property="og:image" content="https://yona-fadub.masterotaku487.workers.dev/capa.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Yona Fã-Dub","operatingSystem":"Android 8.0 ou mais recente","applicationCategory":"EntertainmentApplication","inLanguage":"pt-BR","image":"https://yona-fadub.masterotaku487.workers.dev/logo.png","url":"https://yona-fadub.masterotaku487.workers.dev/","description":"App Android para assistir animes dublados em português por estúdios de fãs."}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{--v:#de1212;--s:#a8a8a8;--b:#242424}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font:17px/1.6 Figtree,system-ui,sans-serif}
+.c{max-width:980px;margin:0 auto;padding:0 22px}
+h1,h2,h3,summary{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.15}
+header{display:flex;align-items:center;gap:10px;font-weight:700}
+header img{width:40px;height:40px}
+header.c{padding-top:20px}
+.topo{padding:72px 0 0}
+h1{font-size:clamp(40px,8vw,82px);font-weight:800;letter-spacing:-.02em;max-width:13ch}
+.topo p{color:var(--s);max-width:46ch;margin:20px 0 30px;font-size:19px}
+.baixar{display:inline-block;background:var(--v);color:#fff;font-weight:700;text-decoration:none;padding:16px 30px;border-radius:6px}
+.baixar.espera{background:#1b1b1b;color:#ddd;border:1px solid var(--b)}
+.nota{display:block;color:var(--s);font-size:14px;margin-top:10px}
+.onda{display:flex;align-items:center;gap:5px;height:150px;margin:48px 0;overflow:hidden}
+.onda i{flex:1;min-width:3px;border-radius:9px;background:var(--v)}
+h2{font-size:clamp(28px,4.5vw,42px);margin:64px 0 12px}
+ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));column-gap:48px}
+li{padding:22px 0;border-top:1px solid var(--b)}
+li h3{font-size:21px;margin-bottom:4px}
+li p,.estudio p,details p{color:var(--s)}
+.estudio{margin-top:72px;padding:36px 30px;border-radius:6px;background:var(--v)}
+.estudio h2{margin:0 0 10px}
+.estudio p{color:#fff;max-width:60ch}
+details{border-top:1px solid var(--b);padding:18px 0}
+summary{font-size:19px;font-weight:600;cursor:pointer}
+details p{margin-top:8px}
+footer.c{margin-top:72px;padding-top:28px;padding-bottom:48px;border-top:1px solid var(--b);color:var(--s);font-size:15px;display:flex;flex-wrap:wrap;gap:22px}
+footer a{color:#fff}
+a:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<header class="c"><img src="/logo.png" alt="" width="40" height="40">Yona Fã-Dub</header>
+<main class="c">
+<section class="topo">
+<h1>Animes dublados por fãs, no seu celular</h1>
+<p>O Yona reúne dublagens em português feitas por estúdios independentes. Escolha um anime, dê o play e acompanhe quem empresta a voz.</p>
+<!-- Quando tiver o link do APK, troque a linha abaixo por: <a class="baixar" href="LINK" rel="nofollow">Baixar para Android</a> -->
+<span class="baixar espera">Download em breve</span>
+<span class="nota">Para Android 8 ou mais recente.</span>
+<div class="onda" id="onda" aria-hidden="true"></div>
+</section>
+<section>
+<h2>O que dá pra fazer no app</h2>
+<ul>
+<li><h3>Baixar episódios</h3><p>Guarde no celular os episódios que permitem download e assista sem internet.</p></li>
+<li><h3>Saber o que vem aí</h3><p>Calendário com a previsão dos próximos episódios e a lista de animes em breve.</p></li>
+<li><h3>Receber aviso de episódio novo</h3><p>Coloque o anime na sua lista ou siga o estúdio e o celular avisa.</p></li>
+<li><h3>Comentar e avaliar</h3><p>Comentários por episódio, com foto e GIF, e nota em estrelas para cada anime.</p></li>
+<li><h3>Conhecer o elenco</h3><p>Veja quem dubla cada personagem e em quais outros animes a pessoa trabalhou.</p></li>
+<li><h3>Assistir do seu jeito</h3><p>Pule a abertura, use a janela flutuante ou envie para a TV com o Web Video Caster.</p></li>
+</ul>
+</section>
+<section class="estudio">
+<h2>Tem um estúdio de dublagem?</h2>
+<p>Publique seus fan-dubs pela área do estúdio, dentro do app: envie episódios, monte o elenco, convide sua equipe e saiba quando a revisão sair.</p>
+</section>
+<section>
+<h2>Perguntas comuns</h2>
+<details><summary>Precisa criar conta?</summary><p>Não. Dá para entrar como anônimo. Entrando com Google ou e-mail, sua lista e seu perfil ficam salvos.</p></details>
+<details><summary>Tem para iPhone?</summary><p>Não. Por enquanto o app é só para Android.</p></details>
+<details><summary>Como instalo o APK?</summary><p>Abra o arquivo baixado. Se o Android pedir, permita a instalação pelo navegador que você usou e toque em instalar.</p></details>
+<details><summary>Quem faz as dublagens?</summary><p>Estúdios de fãs independentes. O nome do estúdio e o elenco aparecem na página de cada anime.</p></details>
+</section>
+</main>
+<footer class="c"><a href="https://discord.gg/JemTpUfsfY" rel="noopener">Discord</a><a href="/privacidade">Termos de uso e privacidade</a><span>Yona Fã-Dub, 2027</span></footer>
+<script>
+const o=document.getElementById('onda');
+for(let i=0;i<64;i++){const b=document.createElement('i');b.style.height=(8+92*Math.abs(Math.sin(i*.37)*Math.sin(i*.11+.6)))+'%';o.appendChild(b)}
+</script>
+</body>
+</html>
