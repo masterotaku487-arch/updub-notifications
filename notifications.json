@@ -24,28 +24,5 @@
       "date": "2026-10-09T12:00:00-03:00"
     }
   ],
-  "yona": [
-    {
-      "id": "yona-test-image-2027",
-      "title": "Em breve 2027 atualização! 🎉",
-      "message": "🎬 YONA FÃ DUB — Spoiler",
-      "date": "2027-01-01T00:37:00-03:00",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS80jgWCov-t8IMF6oorAL-h4VlBcKGrXfcUSDP_J5xawqlma-7hUetkD0&s=10",
-      "url": "https://cdn.discordapp.com/attachments/1515148208882454539/1587842763381149877/yona-tour_1.mp4?ex=6b36694f&is=6b3517cf&hm=5c52e8d73390cd4d51adbbee8f76eeb69f64b64cb8872418f637b7d930855492"
-    },
-    {
-      "id": "teste-imagem-2027-01-01",
-      "title": "Teste com imagem",
-      "message": "Aviso de teste do Yona: esse vem com capa.",
-      "date": "2027-01-01T09:00:00-03:00",
-      "image": "https://static.wikia.nocookie.net/fandubpediabrasil/images/f/f1/Yaiba.webp/revision/latest?cb=20260911192734&path-prefix=pt-br"
-    },
-    {
-      "id": "teste-gif-2027-01-01",
-      "title": "Feliz 2027! 🎉",
-      "message": "Aviso de teste com GIF.",
-      "date": "2027-01-01T09:01:00-03:00",
-      "image": "https://media1.tenor.com/m/uNrNKl_B38QAAAAd/happy-new-year-new-years.gif"
-    }
-  ]
+  "yona": []
 }
